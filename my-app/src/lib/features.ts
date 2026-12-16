@@ -5,7 +5,7 @@ import type { Feature } from '@/components/FeatureGallery';
  * capture and, where it holds up offline, an HTML snapshot the gallery
  * renders live with the named element ringed.
  */
-export const featureGalleries: Record<number, { heading: string; eyebrow?: string; features: Feature[] }> = {
+export const featureGalleries: Record<number, { heading: string; eyebrow?: string; widescreen?: boolean; features: Feature[] }> = {
   5: {
     heading: 'Contracts, read and remembered for you.',
     features: [
@@ -112,78 +112,79 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
   13: {
     heading: 'Gallery',
     eyebrow: '',
+    widescreen: true,
     features: [
       {
-        eyebrow: 'Scale',
-        title: "Expansive maps",
+        eyebrow: 'World',
+        title: 'Bridges above the clouds',
         description:
-          "The largest battle map: a 184 m mountain in the middle, rivers and roads winding round it, five gold mines and the sea on every side. Every block of it can be fought over.",
-        image: '/products/sovereign-realms/island-mountain.jpg',
-        alt: "Sovereign Realms: the Realm v2 island, with its mountain at the centre",
-      },
-      {
-        eyebrow: 'Open world',
-        title: "A world to cross, not just a board",
-        description:
-          "Forests, ridges, rivers and coastline between the two kingdoms. Armies march by road, cut through the woods or sail around the coast, and every part of the land can matter in a fight.",
-        image: '/products/sovereign-realms/forest-canopy.jpg',
-        alt: "Sovereign Realms: a world to cross, not just a board",
-      },
-      {
-        eyebrow: 'Kingdom',
-        title: "Build your own village",
-        description:
-          "Lay out farms, houses, mines, barracks and watch towers, then upgrade the castle to unlock more. This kingdom is built all the way up.",
-        image: '/products/sovereign-realms/kingdom-full.jpg',
-        alt: "Sovereign Realms: build your own village",
+          'The high quarry and blossom islands are connected by narrow wooden bridges. Choose the shortest crossing or take the long way around.',
+        image: '/products/sovereign-realms/cloudrest.webp',
+        alt: 'Wooden bridges connect forested islands above a sea of clouds.',
       },
       {
         eyebrow: 'Heroes',
-        title: "Lead with a hero",
+        title: 'The Lion of Judah',
         description:
-          "King David and Jonathan, the archer prince, are heroes you can play. They fight on the front line, lead their own guard and rise again at the castle after they fall.",
-        image: '/products/sovereign-realms/king-david-castle.jpg',
-        alt: "Sovereign Realms: lead with a hero",
+          'Ride through the city gates with the guard, then take flight for a view of the battle from above.',
+        image: '/products/sovereign-realms/lion-of-judah.webp',
+        alt: 'A crowned rider on a winged lion passes beneath a sandstone arch.',
       },
       {
-        eyebrow: 'Battle',
-        title: "Troops battle in real time",
+        eyebrow: 'At sea',
+        title: 'A duel off the coast',
         description:
-          "Swordsmen and archers clash in formation, with every arrow in flight and every hit landing in the same simulation the player commands.",
-        image: '/products/sovereign-realms/battle-clash.jpg',
-        alt: "Sovereign Realms: troops battle in real time",
-      },
-      {
-        eyebrow: 'Multi-terrain battle',
-        title: "Fight on land and sea",
-        description:
-          "Load troops onto the troop ship, sail them around the coast and land them behind the enemy's lines.",
-        image: '/products/sovereign-realms/troop-ship-sailing.jpg',
-        alt: "Sovereign Realms: fight on land and sea",
+          'Two ships trade fire off the coast. Smoke rolls across the water between their hulls.',
+        image: '/products/sovereign-realms/naval-battle.webp',
+        alt: 'Smoke drifts between two wooden ships flying green and red sails.',
       },
       {
         eyebrow: 'Construction',
-        title: "Place it, then build it",
+        title: 'From farmland to food',
         description:
-          "Choose a building, set it on the ground and Builders walk over and raise it piece by piece, with its progress shown over the site.",
-        image: '/products/sovereign-realms/ui-place-farm.jpg',
-        alt: "Sovereign Realms: place it, then build it",
+          'Choose a site and the builders get to work. The progress bar above the farm shows when the new fields will be ready.',
+        image: '/products/sovereign-realms/farm-construction.webp',
+        alt: 'A farm takes shape beside a watchtower, with the build progress and minimap visible.',
       },
       {
-        eyebrow: 'FPV',
-        title: "First-person view and player control",
+        eyebrow: 'Kingdom',
+        title: 'The capital after dark',
         description:
-          "Take direct control of a hero or any soldier and fight from the ground, while still giving orders to the rest of the army.",
-        image: '/products/sovereign-realms/ui-hero-king-david.jpg',
-        alt: "Sovereign Realms: first-person view and player control",
+          'Night falls on a fully built capital. Torchlight traces the streets from the outer watchtowers to the troops gathered at the temple.',
+        image: '/products/sovereign-realms/capital-at-night.webp',
+        alt: 'A torchlit formation stands beside a temple surrounded by houses, farms and towers.',
       },
       {
-        eyebrow: 'Fog of war',
-        title: "See only what your troops see",
+        eyebrow: 'Cavalry',
+        title: 'Ride out as the king',
         description:
-          "The enemy stays hidden until your units get close. Here 123 troops push across the basin into the unknown.",
-        image: '/products/sovereign-realms/ui-overview-army-orders.jpg',
-        alt: "Sovereign Realms: see only what your troops see",
+          'Drop down from the map and ride through the gates on horseback. The low camera brings the city walls into view.',
+        image: '/products/sovereign-realms/mounted-king.webp',
+        alt: 'The king rides a chestnut horse past a desert fortress gate.',
+      },
+      {
+        eyebrow: 'Command',
+        title: 'Direct the advance',
+        description:
+          'Select a formation and give it orders from above. The command panel stays open while the troops move across the field.',
+        image: '/products/sovereign-realms/army-orders.webp',
+        alt: 'Selected troops advance toward a red formation with the command panel and minimap open.',
+      },
+      {
+        eyebrow: 'First person',
+        title: 'Inside the ranks',
+        description:
+          'Take control of one soldier as the lines meet. The same troops you commanded from above are now fighting at your side.',
+        image: '/products/sovereign-realms/front-line.webp',
+        alt: 'A first-person view between green and red ranks as the armies clash beneath a mountain.',
+      },
+      {
+        eyebrow: 'Siege',
+        title: 'The last line of defense',
+        description:
+          'The fight spills into the streets. Troops crowd the space between the watchtower and the temple as its walls begin to split.',
+        image: '/products/sovereign-realms/temple-siege.webp',
+        alt: 'Soldiers surround a stone temple as its roof and walls break apart.',
       },
     ],
   },

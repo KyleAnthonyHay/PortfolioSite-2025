@@ -185,7 +185,7 @@ export const projects: ProjectCardData[] = [
     title: 'Sovereign Realms',
     tagline: 'Voxel fantasy RTS in Unreal Engine 5',
     description:
-      'A fantasy real-time strategy game in a voxel world: raise a kingdom, train an army and beat an AI commander, from above or on foot as the king. C++ in Unreal Engine 5.8, every model generated in Blender.',
+      'A fantasy real-time strategy game in a voxel world: raise a kingdom, train an army and beat an AI commander, from above or on foot as the king. C++ in Unreal Engine 5.9, every model generated in Blender.',
     image: '/products/sovereign-realms/poster.jpg',
     video: {
       src: '/products/sovereign-realms/loop.mp4',

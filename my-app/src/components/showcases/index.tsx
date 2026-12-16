@@ -22,6 +22,7 @@ import WalkthroughPlayer from '@/components/WalkthroughPlayer';
 const ic = 'w-4 h-4';
 
 interface Showcase {
+  eyebrow?: string;
   heading: string;
   orientation?: 'portrait' | 'landscape';
   items: ShowcaseItem[];
@@ -271,15 +272,16 @@ const playback: Showcase = {
 };
 
 const sovereignRealms: Showcase = {
-  heading: 'Real-time strategy game.',
+  eyebrow: 'Gameplay reel \u00b7 45 seconds',
+  heading: 'The Oath of Iron',
   orientation: 'landscape',
   items: [
     {
       label: 'Showreel',
       icon: <Play className={ic} />,
-      title: 'Sovereign Realms in thirty seconds.',
-      description: 'Captured from the real game with the interface hidden.',
-      media: { kind: 'walkthrough', src: '/products/sovereign-realms/showreel.mp4', poster: '/products/sovereign-realms/poster.jpg', silent: true },
+      title: 'Sovereign Realms in 45 seconds.',
+      description: 'Build a kingdom, sail into battle and lead the charge in first person. Turn on sound for The Oath of Iron.',
+      media: { kind: 'walkthrough', src: '/products/sovereign-realms/showreel.mp4', poster: '/products/sovereign-realms/poster.jpg' },
     },
   ],
 };
@@ -310,7 +312,7 @@ export default function ProjectShowcase({ projectId }: { projectId: number }) {
       <>
         <div className="relative overflow-hidden rounded-[2rem] md:rounded-[2.5rem] bg-zinc-100/70 border border-slate-200/50">
           <div className="px-6 py-12 md:px-14 md:py-16">
-            <p className="text-[11px] uppercase tracking-widest text-zinc-400 font-medium mb-4">Walkthrough</p>
+            <p className="text-[11px] uppercase tracking-widest text-zinc-400 font-medium mb-4">{showcase.eyebrow ?? 'Walkthrough'}</p>
             <h2 className="max-w-[46rem] text-3xl md:text-[2.75rem] font-semibold tracking-tighter leading-[1.05] text-zinc-900 text-balance">
               {showcase.heading}
             </h2>

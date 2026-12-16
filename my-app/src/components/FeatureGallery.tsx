@@ -24,7 +24,7 @@ const ease = [0.16, 1, 0.3, 1] as const;
  * underneath. On a tablet (md to lg) a third of the row leaves the screens too
  * small to read, so each feature takes its own row with the story beside it.
  */
-export default function FeatureGallery({ heading, features, eyebrow = 'How it works' }: { heading: string; features: Feature[]; eyebrow?: string }) {
+export default function FeatureGallery({ heading, features, eyebrow = 'How it works', widescreen = false }: { heading: string; features: Feature[]; eyebrow?: string; widescreen?: boolean }) {
   return (
     <section>
       {eyebrow && <p className="text-[11px] uppercase tracking-widest text-zinc-400 font-medium mb-4">{eyebrow}</p>}
@@ -42,7 +42,7 @@ export default function FeatureGallery({ heading, features, eyebrow = 'How it wo
             className="md:max-lg:grid md:max-lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:max-lg:items-center md:max-lg:gap-8"
           >
             <div className="relative overflow-hidden rounded-[1.5rem] bg-zinc-100/80 border border-slate-200/50 p-4 md:p-5">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-slate-200/70 bg-white shadow-[0_18px_40px_-24px_rgba(0,0,0,0.25)]">
+              <div className={`relative ${widescreen ? 'aspect-video' : 'aspect-[16/10]'} overflow-hidden rounded-xl border border-slate-200/70 bg-white shadow-[0_18px_40px_-24px_rgba(0,0,0,0.25)]`}>
                 {feature.html ? (
                   <SnapshotFrame html={feature.html} highlight={feature.highlight} fallback={feature.image} alt={feature.alt} />
                 ) : (
