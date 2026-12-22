@@ -130,8 +130,8 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       },
       {
         eyebrow: 'Toph',
-        title: 'Break the ground',
-        description: 'Press U to raise a wall, then L to punch the top block at your opponent. With a full meter, press O to slam a slab into the ground and send spikes in both directions.',
+        title: 'Stone and steel',
+        description: 'Raise a wall with U, then press L to fire its top block. Spend half a meter with Q + I for eight seconds of metal armor, or save a full meter for Rupture with O.',
         image: '/products/slopbender/rupture.png',
         alt: 'Toph sends stone spikes up on both sides of her under a red eclipse.',
       },
