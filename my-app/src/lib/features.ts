@@ -131,7 +131,7 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       {
         eyebrow: 'Toph',
         title: 'Stone and steel',
-        description: 'Raise a wall with U, then press L to fire its top block. Spend half a meter with Q + I for eight seconds of metal armor, or save a full meter for Rupture with O.',
+        description: 'Raise a stone wall with U, then press L to launch a shard from its front edge. Spend half a meter with Q + I for eight seconds of metal armor, or save a full meter for Rupture with O.',
         image: '/products/slopbender/rupture.png',
         alt: 'Toph sends stone spikes up on both sides of her under a red eclipse.',
       },
