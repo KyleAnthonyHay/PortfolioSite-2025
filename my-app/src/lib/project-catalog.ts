@@ -1,6 +1,7 @@
 import { projects as projectCards } from './projects';
 import type { ProjectCardData, TechStack } from './chat-events';
 import { projectIcons } from './project-icons';
+import { slopbender } from './slopbender';
 
 /**
  * Everything the chat agent and its widgets know about a project, in one
@@ -59,6 +60,18 @@ interface CatalogDetails {
 }
 
 const details: Record<number, CatalogDetails> = {
+  14: {
+    evidence: 'deployed',
+    aliases: ['Slopbender', 'Slop Bender', 'the fighting game'],
+    corpusNames: ['Slopbender'],
+    image: slopbender.image,
+    unframed: true,
+    landscape: true,
+    video: { src: '/products/slopbender/gameplay.mp4', poster: slopbender.image },
+    highlights: ['C++', 'WebAssembly', 'WebRTC', 'Pixel art'],
+    overview: slopbender.overview,
+    techStack: slopbender.techStack,
+  },
   13: {
     evidence: 'personal',
     aliases: ['Sovereign Realms', 'SovereignRealms', 'Sovereign Realm', 'the RTS', 'the game'],

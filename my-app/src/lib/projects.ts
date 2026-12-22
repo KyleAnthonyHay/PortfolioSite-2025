@@ -1,4 +1,5 @@
 import type { ScreenSource } from '@/components/PhoneFrame';
+import { slopbender } from './slopbender';
 
 export type ProjectCategory = 'iOS Apps' | 'macOS Apps' | 'Web Apps' | 'Games';
 
@@ -197,6 +198,18 @@ export const projects: ProjectCardData[] = [
     landscape: true,
     category: 'Games',
     featured: true,
+  },
+  {
+    ...slopbender,
+    category: 'Games',
+    featured: true,
+    live: true,
+    video: {
+      src: '/products/slopbender/loop.mp4',
+      poster: slopbender.image,
+      ratio: 16 / 9,
+      bare: true,
+    },
   },
 ];
 

@@ -298,6 +298,18 @@ const showcases: Record<number, Showcase> = {
   11: prodBot,
   12: playback,
   13: sovereignRealms,
+  14: {
+    eyebrow: 'Gameplay \u00b7 20 seconds',
+    heading: 'Fire against water',
+    orientation: 'landscape',
+    items: [{
+      label: 'Gameplay',
+      icon: <Play className={ic} />,
+      title: 'A fireball meets a wall of water.',
+      description: 'Watch Katara catch the first shot, then see both fighters unleash their specials in Free Play. Turn on sound to hear the score.',
+      media: { kind: 'walkthrough', src: '/products/slopbender/gameplay.mp4', poster: '/products/slopbender/poster.png' },
+    }],
+  },
 };
 
 export default function ProjectShowcase({ projectId }: { projectId: number }) {

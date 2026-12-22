@@ -178,6 +178,14 @@ const featuresByProject: Record<number, typeof ontractFeatures> = {
   11: prodBotFeatures,
   12: playbackFeatures,
   13: sovereignRealmsFeatures,
+  14: [
+    { icon: <Play className="w-4 h-4" />, title: 'First round', description: 'Move with A and D, jump with Space and guard with Q. Try J for a jab, K for a kick and L for a projectile.' },
+    { icon: <Zap className="w-4 h-4" />, title: 'Short combos', description: 'Tap K twice for a follow-up. Try it in the air for a backspin, or press Down and K together to dive.' },
+    { icon: <BookOpen className="w-4 h-4" />, title: 'Practice at any time', description: 'Free Play gives you a full meter. Open the move list during a match to pause both fighters and try a preview.' },
+    { icon: <Users className="w-4 h-4" />, title: 'Couch versus', description: 'Choose Versus and change CPU to P2. One player moves with WASD and attacks with F and G. The other uses the arrows and J and K.' },
+    { icon: <Network className="w-4 h-4" />, title: 'Online versus', description: 'Press N at the title screen to invite a friend. Pick your fighters independently, then play best of three over a direct browser connection.' },
+    { icon: <Gauge className="w-4 h-4" />, title: 'One simulation', description: 'The browser and Windows builds share a C++ renderer and run the same combat rules at 60 ticks per second.' },
+  ],
 };
 
 interface ProjectFeaturesProps {

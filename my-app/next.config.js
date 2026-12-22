@@ -2,6 +2,9 @@ const path = require('path');
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async rewrites() {
+    return [{ source: '/slopbender', destination: '/products/slopbender/play.html' }];
+  },
   experimental: {
     agentUpgrade: 'security',
   },

@@ -1,0 +1,18 @@
+---
+project: Slopbender
+slug: slopbender
+---
+
+## Overview and context
+<!-- meta: {"category":"overview","technologies":["C++","WebAssembly","WebRTC","Unreal Engine 5.9"]} -->
+Slopbender is Kyle-Anthony Hay's personal pixel-art fighting game. Play the browser version at https://www.kyleanthonyhay.com/slopbender or see gameplay and the control guide at https://www.kyleanthonyhay.com/projects/14. It is a fan project. No sales, audience or store release figures are available.
+
+Zuko uses short fire strikes, Jet Rush and lightning. Katara can slide on ice, shoot three ice darts from guard and use a special with eight arms of water. The player can practice in Free Play, fight waves of enemies or play best-of-three Versus matches against a computer or another player. Each round lasts up to 60 seconds.
+
+## Controls and multiplayer
+<!-- meta: {"category":"features","technologies":["WebRTC"]} -->
+Players can navigate the web menus with a cursor and fight with a keyboard. Tab opens an animated move list, and 1 and 2 switch between the two fighters. Two people on one keyboard choose Versus, then change the opponent to P2. On separate computers, choose Online or press N at the title screen and send the two-minute invite link to a friend. Both pick a fighter and press Ready. A direct WebRTC connection carries the players' inputs. Networks that restrict peer connections can prevent a match.
+
+## Technical implementation
+<!-- meta: {"category":"architecture","technologies":["C++","WebAssembly","Emscripten","Web Audio","Next.js"]} -->
+The browser and Windows builds share a C++ simulation, a 320 by 180 pixel renderer and a stereo mixer. Emscripten compiles the web version to WebAssembly. A Next.js route temporarily stores encrypted connection offers and answers. Once connected, each browser runs the same 60-tick simulation using the two streams of keyboard inputs. The site includes a gameplay reel rendered from WebAssembly.

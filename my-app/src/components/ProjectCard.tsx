@@ -176,7 +176,7 @@ export default function ProjectCard({
           rel="noopener noreferrer"
           className="absolute bottom-6 right-6 inline-flex h-8 items-center gap-1 rounded-full border border-zinc-200 bg-white px-3 text-xs font-medium text-zinc-700 transition-all duration-200 hover:border-zinc-900 hover:text-zinc-900 active:scale-[0.97]"
         >
-          Open app <span aria-hidden>↗</span>
+          {project.category === 'Games' ? 'Play game' : 'Open app'} <span aria-hidden>↗</span>
         </a>
       )}
     </div>

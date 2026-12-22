@@ -10,6 +10,7 @@ import ProjectShowcase from '@/components/showcases';
 import { hasShowcase } from '@/components/showcases/registry';
 import FeatureGallery from '@/components/FeatureGallery';
 import { featureGalleries } from '@/lib/features';
+import { slopbender } from '@/lib/slopbender';
 
 function BackLink() {
   return (
@@ -46,6 +47,7 @@ interface Project {
 }
 
 const projects: Project[] = [
+  { ...slopbender, category: 'Game', hasDetailedView: true },
   {
     id: 13,
     title: 'Sovereign Realms',
@@ -279,7 +281,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
                 <h1 className="text-4xl md:text-5xl tracking-tighter leading-none text-zinc-900">{project.title}</h1>
                 {project.link && (
                   <a href={project.link} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-1.5 rounded-xl bg-zinc-900 px-4 text-sm font-medium text-white hover:bg-zinc-800 active:scale-[0.98] transition-all duration-200">
-                    Open app <FiArrowUpRight className="w-4 h-4" />
+                    {project.category === 'Game' ? 'Play game' : 'Open app'} <FiArrowUpRight className="w-4 h-4" />
                   </a>
                 )}
                 {project.github && (
@@ -289,6 +291,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
                 )}
               </div>
               <p className="text-base text-zinc-500 leading-relaxed max-w-[65ch]">{project.overview}</p>
+              {project.id === slopbender.id && (
+                <p className="mt-4 max-w-[65ch] text-sm leading-relaxed text-zinc-600">
+                  Use the cursor to choose a mode. Press <strong>Tab</strong> for moves, <strong>1</strong> for Zuko
+                  or <strong>2</strong> for Katara. To play a friend on another computer, choose <strong>Online</strong> and
+                  share the two-minute invite link. Both players need a keyboard.
+                </p>
+              )}
             </AnimatedSection>
 
             {/* Showcase, or the static hero image when a project has no showcase */}

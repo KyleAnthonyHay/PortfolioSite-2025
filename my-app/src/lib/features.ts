@@ -109,6 +109,34 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       },
     ],
   },
+  14: {
+    heading: 'Two fighters, two ways to play',
+    eyebrow: 'Inside the game',
+    widescreen: true,
+    features: [
+      {
+        eyebrow: 'Zuko',
+        title: 'Close the gap',
+        description: 'Hold U to steer Jet Rush. Once your meter fills, press O to send lightning across the arena.',
+        image: '/products/slopbender/lightning.png',
+        alt: 'Zuko fires a forked bolt of lightning across the arena.',
+      },
+      {
+        eyebrow: 'Katara',
+        title: 'Control the space',
+        description: 'Slide out of reach with Shift. Press O with a full meter to strike on both sides with eight arms of water.',
+        image: '/products/slopbender/octopus.png',
+        alt: 'Eight curling arms of water fan out around Katara.',
+      },
+      {
+        eyebrow: 'Move list',
+        title: 'Watch the timing',
+        description: 'Open the guide with Tab and pick a combo. Follow the underline as each key is pressed. Click the preview for a closer look.',
+        image: '/products/slopbender/guide.png',
+        alt: 'The guide shows Katara demonstrating a backspin kick beside the keys for each combo.',
+      },
+    ],
+  },
   13: {
     heading: 'Gallery',
     eyebrow: '',
