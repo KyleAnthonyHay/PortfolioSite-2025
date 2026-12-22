@@ -299,14 +299,14 @@ const showcases: Record<number, Showcase> = {
   12: playback,
   13: sovereignRealms,
   14: {
-    eyebrow: 'Gameplay \u00b7 20 seconds',
-    heading: 'Fire against water',
+    eyebrow: 'Trailer \u00b7 30 seconds',
+    heading: 'Zuko vs. Katara',
     orientation: 'landscape',
     items: [{
       label: 'Gameplay',
       icon: <Play className={ic} />,
-      title: 'A fireball meets a wall of water.',
-      description: 'Watch Katara catch the first shot, then see both fighters unleash their specials in Free Play. Turn on sound to hear the score.',
+      title: 'Fire and water under an eclipse',
+      description: 'Watch Zuko chase Katara into the air before Lightning meets Octopus. Turn on sound to hear the score.',
       media: { kind: 'walkthrough', src: '/products/slopbender/gameplay.mp4', poster: '/products/slopbender/poster.png' },
     }],
   },

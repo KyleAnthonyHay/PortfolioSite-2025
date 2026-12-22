@@ -110,7 +110,7 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
     ],
   },
   14: {
-    heading: 'Two fighters, two ways to play',
+    heading: 'Meet the fighters',
     eyebrow: 'Inside the game',
     widescreen: true,
     features: [
@@ -127,6 +127,20 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
         description: 'Slide out of reach with Shift. Press O with a full meter to strike on both sides with eight arms of water.',
         image: '/products/slopbender/octopus.png',
         alt: 'Eight curling arms of water fan out around Katara.',
+      },
+      {
+        eyebrow: 'Toph',
+        title: 'Break the ground',
+        description: 'Press U to raise a wall, then L to punch the top block at your opponent. With a full meter, press O to slam a slab into the ground and send spikes in both directions.',
+        image: '/products/slopbender/rupture.png',
+        alt: 'Toph sends stone spikes up on both sides of her under a red eclipse.',
+      },
+      {
+        eyebrow: 'Fight',
+        title: 'Face the Cinder Guard',
+        description: 'Watch for a raised fist while you dodge incoming fire. Officers join the fight in wave three. Clear a wave to recover health.',
+        image: '/products/slopbender/raiders.png',
+        alt: 'Two armored Cinder Guard troops approach Toph from opposite sides.',
       },
       {
         eyebrow: 'Move list',
