@@ -131,7 +131,7 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       {
         eyebrow: 'Toph',
         title: 'Stone and steel',
-        description: 'Raise Rampart with U, then press L to launch its sloping face. Q + I spends half a meter on eight seconds of armor and turns L into Steel Wave. Armor takes ten seconds to recharge.',
+        description: 'Raise Rampart with U and launch its face with L. Q + I spends half a meter on eight seconds of armor. Press I to roll under a fireball and kick up the floor beneath your opponent.',
         image: '/products/slopbender/rupture.png',
         alt: 'Toph sends stone spikes up on both sides of her under a red eclipse.',
       },
