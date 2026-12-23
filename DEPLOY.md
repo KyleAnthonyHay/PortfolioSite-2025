@@ -2,7 +2,7 @@
 
 Repo: `~/Documents/CODE/Other/Web/Personal-Portfolio/PortfolioSite-2025` (run commands from here unless a step says `my-app/` or `backend/`).
 Site: Next.js in `my-app/` on Vercel. `backend/` is only Pinecone seed scripts (no server).
-Branch flow: `misc` → `dev` → `main`. Vercel and Railway deploy production from `main` only.
+Branch flow: `misc` → `dev` → `main` → `production`. Vercel deploys production from `production` only; see Releases in `PRODUCTION.md`. Section 6 below predates that branch.
 
 Rules
 - Never print, paste or commit secret values. Show variable names only.

@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# Releases
+
+Pushing `main` does not deploy. Only `npm run release` does, and only when the user asks for a release. Batch small changes and test them on a local production build first. See Releases in `../PRODUCTION.md`.

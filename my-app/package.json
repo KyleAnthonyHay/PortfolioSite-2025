@@ -4,10 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/check-function-size.mjs",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "slopbender:copy": "node scripts/copy-slopbender.mjs",
+    "release": "bash scripts/release.sh",
     "postings:forget": "node --env-file=.env.local scripts/forget-posting.mjs",
     "test:fit": "node --import ../backend/node_modules/tsx/dist/loader.mjs --test scripts/test-fit.ts",
     "test:chat": "node --import ../backend/node_modules/tsx/dist/loader.mjs --test scripts/test-chat.ts",

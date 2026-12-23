@@ -2,8 +2,42 @@
 
 The website runs on Vercel at https://kyleanthonyhay.com. The Vercel project is
 `portfolio-site-2025` in `haykyle917-2548s-projects`, with `my-app` as its root and
-files outside the root included. Production follows `main`; release changes
-through `misc` → `dev` → `main`.
+files outside the root included. Production follows the `production` branch.
+Pushes to every other branch, `main` included, deploy nothing
+(`my-app/vercel.json`).
+
+## Releases
+
+One-time setup, needed before the first release:
+
+1. `git push origin origin/main:refs/heads/production` creates the branch.
+   Preview deployments are off, so this deploys nothing.
+2. In Vercel, open the project's Settings → Environments → Production → Branch
+   Tracking, change `main` to `production` and save.
+
+Work on `main` or any other branch and push as often as you like. To try the
+production build, run `npm run build` and `npm start` from `my-app`, then open
+http://localhost:3000. `npm run dev` is enough for most edits.
+
+When a batch is ready, push it to `main` and run from `my-app`:
+
+- `npm run release -- --check` builds and lists what would go live.
+- `npm run release` does the same, asks you to type `release`, then moves
+  `production` up to `main`. That push makes one production deployment.
+
+For a Slopbender update, build the game with `node Web/build.mjs --hosted`, then
+run `npm run slopbender:copy` from `my-app`. It copies `play.html` and the three
+audio files it uses, and deletes audio from earlier builds. Add a path after `--`
+if the game is not in `CODE/Games/Slopbender`. Test `/slopbender` on the local
+production build. With that build on port 3129, `node Web/duel.cjs` in the game
+repository plays an online match between two browsers. Commit as many game
+updates as you want before one release.
+
+`npm run build` fails if a function's files exceed 30 MB. Vercel stores each
+function again with every deployment, and one `fs` read with a variable path
+under `public/` once put every video and game file into two functions. Mark
+such paths with `/* turbopackIgnore: true */` and list the files they need in
+`outputFileTracingIncludes`.
 
 ## Services
 
@@ -50,7 +84,7 @@ run `npx convex deploy` from `my-app` and verify the production deployment.
 From `my-app`, run `npm ci`, `npm run typecheck`, and `npm run build`.
 Type errors now fail the build. Runtime knowledge, profile facts, PDF fonts and
 images, and the résumé are explicitly included through `next.config.js`.
-Verify the live custom domain after the main deployment is Ready:
+Verify the live custom domain after the production deployment is Ready:
 
 - Ask the agent what YarnScript is built with, then check a real job posting.
 - Confirm the notification reaches the configured recipients through Resend.
