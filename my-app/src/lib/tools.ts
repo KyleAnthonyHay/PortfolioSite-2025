@@ -1513,7 +1513,9 @@ export const sendNote = tool(
 /** Page count and size of the résumé PDF in public/, for the card's caption. */
 async function resumeFileFacts(): Promise<{ pages?: number; size?: string }> {
   try {
-    const file = await fs.readFile(/* turbopackIgnore: true */ path.join(process.cwd(), 'public', profile.resumePdf.replace(/^\//, '')));
+    // Without the inner ignore the variable file name makes Turbopack trace all of public/ (videos,
+    // Slopbender) into every function that imports this file. next.config.js includes the PDF itself.
+    const file = await fs.readFile(/* turbopackIgnore: true */ path.join(/* turbopackIgnore: true */ process.cwd(), 'public', profile.resumePdf.replace(/^\//, '')));
     // The page tree's root carries the total in /Count; outlines can too, so prefer the /Pages one.
     const text = file.toString('latin1');
     const count = text.match(/\/Type\s*\/Pages\b[^>]*?\/Count\s+(\d+)/) ?? text.match(/\/Count\s+(\d+)/);
