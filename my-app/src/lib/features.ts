@@ -147,7 +147,7 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
         title: 'Watch the timing',
         description: 'Open the guide with Tab and pick a combo. Follow the underline as each key is pressed. Click the preview for a closer look.',
         image: '/products/slopbender/guide.png',
-        alt: 'The move guide shows Zuko charging Fire Pulse with J held down.',
+        alt: 'The move guide shows Katara sweeping water around her as she performs Backspin.',
       },
     ],
   },

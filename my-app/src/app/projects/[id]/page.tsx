@@ -293,9 +293,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
               <p className="text-base text-zinc-500 leading-relaxed max-w-[65ch]">{project.overview}</p>
               {project.id === slopbender.id && (
                 <p className="mt-4 max-w-[65ch] text-sm leading-relaxed text-zinc-600">
-                  Click a mode and press <strong>Tab</strong> for moves. Press <strong>1</strong> for Zuko,
-                  <strong> 2</strong> for Katara or <strong>3</strong> for Toph. To play a friend on another computer, choose <strong>Online</strong> and
-                  share the two-minute invite link. Both players need a keyboard.
+                  Press <strong>Tab</strong> and click any of the five fighters to preview their moves. To play a friend, choose <strong>Online</strong> and share the room code or invite link. Invites expire after ten minutes. Both players need a keyboard.
                 </p>
               )}
             </AnimatedSection>
