@@ -305,8 +305,8 @@ const showcases: Record<number, Showcase> = {
     items: [{
       label: 'Gameplay',
       icon: <Play className={ic} />,
-      title: 'Fire and water under an eclipse',
-      description: 'Watch Zuko chase Katara into the air before Lightning meets Octopus. Turn on sound to hear the score.',
+      title: 'Fire and water on Black',
+      description: 'Two computer fighters trade perfect blocks and smash attacks. Turn on sound for the final hit.',
       media: { kind: 'walkthrough', src: '/products/slopbender/gameplay.mp4', poster: '/products/slopbender/poster.png' },
     }],
   },
