@@ -117,14 +117,14 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       {
         eyebrow: 'Zuko',
         title: 'Close the gap',
-        description: 'Hold U to steer Jet Rush. Tap L twice, then O to throw lightning for half your meter. Fill the bar for a blast of fire that breaks walls.',
+        description: 'Hold U to steer Jet Rush. Tap L twice, then E to throw lightning for half your meter. Fill the bar for a blast of fire that breaks walls.',
         image: '/products/slopbender/lightning.png',
         alt: 'Zuko fires a forked bolt of lightning across the arena.',
       },
       {
         eyebrow: 'Katara',
         title: 'Control the space',
-        description: 'Slide out of reach with Shift. Press O with a full meter to strike on both sides with eight arms of water.',
+        description: 'Slide out of reach with Shift. Press E with a full meter to strike on both sides with eight arms of water.',
         image: '/products/slopbender/octopus.png',
         alt: 'Eight curling arms of water fan out around Katara.',
       },
