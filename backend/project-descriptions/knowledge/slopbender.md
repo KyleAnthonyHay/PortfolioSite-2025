@@ -7,7 +7,7 @@ slug: slopbender
 <!-- meta: {"category":"overview","technologies":["C++","WebAssembly","WebRTC","Unreal Engine 5.9"]} -->
 Slopbender is Kyle-Anthony Hay's personal pixel-art fighting game. Play the browser version at https://www.kyleanthonyhay.com/slopbender or see gameplay and the control guide at https://www.kyleanthonyhay.com/projects/14. It is a fan project. No sales, audience or store release figures are available.
 
-Zuko uses short fire strikes, Jet Rush and lightning. Katara can slide on ice, shoot three ice darts from guard and use a special with eight arms of water. Toph can kick a boulder, raise a wall and punch its top block forward. Her Rupture special raises a slab and slams it down, sending up stone spikes. The player can practice in Free Play, fight waves of Cinder Guard troops or play best-of-three Versus matches against a computer or another player. Each round lasts up to 60 seconds.
+Zuko uses short fire strikes, Jet Rush and lightning. Katara can slide on ice, shoot three ice darts from guard and use a special with eight arms of water that crash over an opponent and drain along the floor. Toph can kick a boulder, raise a wall and punch its top block forward. Her Rupture special slams a slab down and breaks the floor on both sides into spikes, rubble and rolling dust. Each fighter can hold the heavy button to charge a stronger hit. A blocked attack shows a guard made of the defender's own element. Fire scorches and cracks stone, and water darkens it. The player can practice in Free Play, fight waves of Cinder Guard troops or play best-of-three Versus matches against a computer or another player. Each round lasts up to 60 seconds.
 
 ## Controls and multiplayer
 <!-- meta: {"category":"features","technologies":["WebRTC"]} -->

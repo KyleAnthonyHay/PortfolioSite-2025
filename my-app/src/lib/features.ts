@@ -131,14 +131,14 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       {
         eyebrow: 'Toph',
         title: 'Stone and steel',
-        description: 'Raise Rampart with U and launch its face with L. Q + I spends half a meter on eight seconds of armor. Press I to roll under a fireball and kick up the floor beneath your opponent.',
+        description: 'Raise Rampart with U and launch its face with L. Q + I spends half a meter on five seconds of steel armor. In armor, press I to roll under a fireball and kick up the floor beneath your opponent.',
         image: '/products/slopbender/rupture.png',
         alt: 'Toph sends stone spikes up on both sides of her under a red eclipse.',
       },
       {
         eyebrow: 'Fight',
         title: 'Face the Cinder Guard',
-        description: 'Watch for a raised fist while you dodge incoming fire. Officers join the fight in wave three. Clear a wave to recover health.',
+        description: 'Watch for a raised fist while you dodge incoming fire. Hold I to charge a heavy hit, then let go. Officers join the fight in wave three. Clear a wave to recover health.',
         image: '/products/slopbender/raiders.png',
         alt: 'Two armored Cinder Guard troops approach Toph from opposite sides.',
       },
