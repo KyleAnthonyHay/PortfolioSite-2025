@@ -11,7 +11,7 @@ Zuko uses short fire strikes, Jet Rush and lightning. Katara can slide on ice, s
 
 ## Controls and multiplayer
 <!-- meta: {"category":"features","technologies":["WebRTC"]} -->
-Players can navigate the web menus with a cursor and fight with a keyboard. Tab opens an animated move list. Press 1 for Zuko, 2 for Katara or 3 for Toph. Two people on one keyboard choose Versus, then change the opponent to P2. On separate computers, choose Online or press N at the title screen and send the two-minute invite link to a friend. Both pick a fighter and press Ready. A direct WebRTC connection carries the players' inputs. Networks that restrict peer connections can prevent a match.
+Players can navigate the web menus with a cursor and fight with a keyboard. Tab opens an animated move list. Press 1 for Zuko, 2 for Katara or 3 for Toph. Two people on one keyboard choose Versus, then change the opponent to P2. On separate computers, choose Online or press N at the title screen, then create a room and send its six-character code or link. Both pick a fighter and press Ready. A direct WebRTC connection carries the players' inputs. Networks that restrict peer connections can prevent a match.
 
 ## Technical implementation
 <!-- meta: {"category":"architecture","technologies":["C++","WebAssembly","Emscripten","Web Audio","Next.js"]} -->

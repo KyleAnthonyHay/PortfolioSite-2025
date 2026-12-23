@@ -117,7 +117,7 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       {
         eyebrow: 'Zuko',
         title: 'Close the gap',
-        description: 'Hold U to steer Jet Rush. Once your meter fills, press O to send lightning across the arena.',
+        description: 'Hold U to steer Jet Rush. Two jabs and O throw lightning for half your meter. Fill the bar for a blast of fire that breaks walls.',
         image: '/products/slopbender/lightning.png',
         alt: 'Zuko fires a forked bolt of lightning across the arena.',
       },

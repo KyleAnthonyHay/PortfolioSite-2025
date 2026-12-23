@@ -1,9 +1,10 @@
 import { getCache } from '@vercel/functions';
 
-// Route both halves of the invitation to the same regional cache. Match inputs
+// Route both halves of a room's handshake to the same regional cache. Match inputs
 // travel directly over WebRTC. This endpoint only sees two sealed descriptions.
 export const preferredRegion = 'iad1';
-const ttl = 120;
+// Long enough to read a room code out or send its link.
+const ttl = 600;
 const limit = 16_384;
 const cache = getCache({ namespace: 'slopbender-v1' });
 
@@ -29,6 +30,11 @@ export async function POST(request: Request) {
   const entry = await cache.get(key) as { value: string; until: number } | null;
   const fresh = entry && entry.until > Date.now();
   if (data.value === undefined) return reply(200, fresh ? entry.value : '');
+  // The host left or the match began, so the code stops working at once.
+  if (data.value === '' && data.slot === 'offer') {
+    await Promise.all([cache.delete(key), cache.delete(data.id + '/answer')]);
+    return reply(200);
+  }
   if (typeof data.value !== 'string' || !/^[A-Za-z0-9+/]{80,16000}={0,2}$/.test(data.value)) {
     return reply(400);
   }
