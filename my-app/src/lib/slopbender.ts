@@ -11,6 +11,6 @@ export const slopbender = {
   techStack: {
     frontend: ['C++', 'WebAssembly', 'Canvas 2D', 'Web Audio'],
     backend: ['WebRTC data channels', 'Next.js room endpoint'],
-    infrastructure: ['Emscripten', 'Unreal Engine 5.9 for Windows', 'Vercel'],
+    infrastructure: ['Emscripten', 'Vercel'],
   },
 };
