@@ -2163,10 +2163,8 @@ function createLab({core,moves,onClose}){
     begin(a,b){core._startDuel(a,b);mode=core._state();canvas.focus({preventScroll:true});draw();},
     end(){core._leaveDuel();mode=core._state();draw();}
   }):null;
-  // The dev lab is for local builds. The public site and its previews never offer it.
   const labButton=document.querySelector('#labOpen');
-  const local=location.protocol==='file:'||['localhost','127.0.0.1'].includes(location.hostname);
-  const lab=local?createLab({
+  const lab=createLab({
     core,
     // Match controls only, without the menu keys.
     moves:Object.fromEntries(Object.entries(solo).filter(([,bit])=>
@@ -2180,8 +2178,8 @@ function createLab({core,moves,onClose}){
       audio?.resume().catch(()=>{});
       loop=requestAnimationFrame(animate);
     }
-  }):null;
-  const canOpenLab=()=>!!lab&&running&&!lab.active&&!duel?.open&&!!(mode&TITLE);
+  });
+  const canOpenLab=()=>running&&!lab.active&&!duel?.open&&!!(mode&TITLE);
   function showLabButton(){labButton.hidden=!canOpenLab();}
   function openLab(){
     if(!canOpenLab()||away)return;
@@ -2275,7 +2273,7 @@ function createLab({core,moves,onClose}){
     showLabButton();
   }
   function animate(time){
-    if(!running||away||lab?.active)return;
+    if(!running||away||lab.active)return;
     debt+=Math.min(120,Math.max(0,time-previous))*0.06;
     previous=time;
     const render=debt>=1;
@@ -2346,7 +2344,7 @@ function createLab({core,moves,onClose}){
       }
       return;
     }
-    if(lab?.active){lab.keydown(event);return;}
+    if(lab.active){lab.keydown(event);return;}
     if(event.target===labButton&&(event.code==='Enter'||event.code==='Space'))return;
     if(event.code==='KeyB'&&!event.ctrlKey&&!event.repeat&&canOpenLab()){
       event.preventDefault();openLab();return;
@@ -2373,14 +2371,14 @@ function createLab({core,moves,onClose}){
     keys.add(code);taps.add(code);
   });
   window.addEventListener('keyup',event=>{
-    keys.delete(event.code);lab?.keyup(event.code);
+    keys.delete(event.code);lab.keyup(event.code);
   });
   function focusChange(hidden){
     if(away===hidden)return;
     away=hidden;
     clearKeys();
     if(!running)return;
-    if(lab?.active){lab.suspend(hidden);return;}
+    if(lab.active){lab.suspend(hidden);return;}
     if(away){
       cancelAnimationFrame(loop);
       clearTimeout(cursorTimer);
