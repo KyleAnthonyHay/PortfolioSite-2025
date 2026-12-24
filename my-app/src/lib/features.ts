@@ -124,7 +124,7 @@ export const featureGalleries: Record<number, { heading: string; eyebrow?: strin
       {
         eyebrow: 'Katara',
         title: 'Control the space',
-        description: 'Slide out of reach with Shift. Press E with a full meter to strike on both sides with eight arms of water.',
+        description: 'Press E with a full meter for Tidal Smash. For half a meter, press K, L, then E to unleash eight arms of water, or use Q + E to cast Octopus directly.',
         image: '/products/slopbender/octopus.png',
         alt: 'Eight curling arms of water fan out around Katara.',
       },
